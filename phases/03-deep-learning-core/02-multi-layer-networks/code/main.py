@@ -2,6 +2,8 @@ import math
 import random
 
 
+import utils.transport
+import utils.session
 def sigmoid(x):
     x = max(-500.0, min(500.0, x))
     return 1.0 / (1.0 + math.exp(-x))
